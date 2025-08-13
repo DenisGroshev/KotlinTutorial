@@ -1,0 +1,1 @@
+class Book(val name: String, var yearOfPublishing: Int? = null, var price: Int?)
